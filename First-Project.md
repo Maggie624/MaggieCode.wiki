@@ -1,0 +1,1 @@
+This project is used to imitate the actions when people use TaoBao for shopping、browsing ads and so on.
